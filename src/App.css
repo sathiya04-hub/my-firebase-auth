@@ -20,3 +20,12 @@
 .App-link {
   color: #09d3ac;
 }
+
+.siginpage{ margin:10% auto; width:40%; padding:10%; border:5px solid #55acee; }
+.signOut{ margin:20px; text-align: right; cursor: pointer;}
+.signOut>a>img{vertical-align: middle;}
+.selfCenter{
+  margin:20px auto;
+  width:60%; padding:2%;
+  border:5px solid #55acee;
+}
