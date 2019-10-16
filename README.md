@@ -66,3 +66,24 @@ This section has moved here: https://facebook.github.io/create-react-app/docs/de
 ### `npm run build` fails to minify
 
 This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+
+
+## Available Scripts
+### Twitter Outh Implementation
+In the project directory, you can run:
+
+npm add firebase
+npm add react-firebaseui
+npm install --save react-twitter-embed
+
+### Add console.firebase
+https://console.firebase.google.com/
+
+In the project page, Enter Project name and  Configure, Authentication and Sign-in method
+
+### Create Twitter App for developer (create an app)
+https://developer.twitter.com/en/apps/16869167
+In this page, Enter App name and Configure
+
+### Tutorial Link: 
+https://www.youtube.com/watch?v=zq0TuNqV0Ew
