@@ -1,9 +1,8 @@
 import React, { Component } from 'react';
-import logo from './logo.svg';
 import './App.css';
 import firebase from "firebase";
 import StyledFirebaseAuth from "react-firebaseui/StyledFirebaseAuth";
-import { TwitterTimelineEmbed, TwitterShareButton, TwitterFollowButton, TwitterHashtagButton, TwitterMentionButton, TwitterTweetEmbed, TwitterMomentShare, TwitterDMButton, TwitterVideoEmbed, TwitterOnAirButton } from 'react-twitter-embed';
+import { TwitterTimelineEmbed, TwitterShareButton } from 'react-twitter-embed';
 
 firebase.initializeApp({
       apiKey: "AIzaSyBK4SCBgb6DeB2NMEhEXSHdpgFqstUArF4",
@@ -24,8 +23,6 @@ class App extends Component {
   }
   componentDidMount = () =>{   
     firebase.auth().onAuthStateChanged(user => {
-      const currentUser = user; 
-      //console.log(currentUser);
       this.setState({isSignedIn: !!user})
     })
   }
@@ -34,7 +31,7 @@ class App extends Component {
       <div className="App">
         {this.state.isSignedIn ? (
           <span>
-            <div className="signOut"><a onClick={() => firebase.auth().signOut()}><img alt="Profile Picture" src={firebase.auth().currentUser.photoURL} /> Sign Out!</a></div>            
+            <div className="signOut"><button onClick={() => firebase.auth().signOut()}><img alt="Profile" src={firebase.auth().currentUser.photoURL} /> Sign Out!</button></div>            
             <h1>Welcome {firebase.auth().currentUser.displayName}</h1>
             
             <h2>Display timeline or tweets</h2>

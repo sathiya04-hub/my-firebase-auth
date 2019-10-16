@@ -87,3 +87,7 @@ In this page, Enter App name and Configure
 
 ### Tutorial Link: 
 https://www.youtube.com/watch?v=zq0TuNqV0Ew
+
+
+### React Twitter Embed Component
+https://saurabhnemade.github.io/react-twitter-embed/

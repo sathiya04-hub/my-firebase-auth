@@ -24,6 +24,8 @@
 .siginpage{ margin:10% auto; width:40%; padding:10%; border:5px solid #55acee; }
 .signOut{ margin:20px; text-align: right; cursor: pointer;}
 .signOut>a>img{vertical-align: middle;}
+.signOut>button{background-color: #1b95e0; color:#fff; border:none;}
+.signOut>button>img{vertical-align: middle;}
 .selfCenter{
   margin:20px auto;
   width:60%; padding:2%;
