@@ -70,6 +70,7 @@ This section has moved here: https://facebook.github.io/create-react-app/docs/tr
 
 ## Available Scripts
 ### Twitter Outh Implementation
+
 In the project directory, you can run:
 
 npm add firebase
@@ -83,11 +84,14 @@ In the project page, Enter Project name and  Configure, Authentication and Sign-
 
 ### Create Twitter App for developer (create an app)
 https://developer.twitter.com/en/apps/16869167
+
 In this page, Enter App name and Configure
+
+### React Twitter Embed Component
+https://www.npmjs.com/package/react-twitter-embed
+
+Simplest way to add Twitter Widgets to your react project
+
 
 ### Tutorial Link: 
 https://www.youtube.com/watch?v=zq0TuNqV0Ew
-
-
-### React Twitter Embed Component
-https://saurabhnemade.github.io/react-twitter-embed/
