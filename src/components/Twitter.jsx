@@ -2,7 +2,7 @@ import React, { Component } from 'react';
 import './Twitter.css';
 import firebase from "firebase";
 import StyledFirebaseAuth from "react-firebaseui/StyledFirebaseAuth";
-import { TwitterTimelineEmbed, TwitterShareButton } from 'react-twitter-embed';
+import { TwitterTimelineEmbed, TwitterShareButton, TwitterTweetEmbed } from 'react-twitter-embed';
 
 firebase.initializeApp({
       apiKey: "AIzaSyBK4SCBgb6DeB2NMEhEXSHdpgFqstUArF4",
@@ -23,6 +23,9 @@ class Twitter extends Component {
   componentDidMount = () =>{   
     firebase.auth().onAuthStateChanged(user => {
       this.setState({isSignedIn: !!user})
+      //console.log(firebase.auth().currentUser);
+      //console.log(firebase.auth().currentUser.providerData[0]);
+      //console.log(firebase.auth().currentUser.uid);
     })
   }
   render() {
@@ -33,12 +36,17 @@ class Twitter extends Component {
             <div className="signOut"><button onClick={() => firebase.auth().signOut()}><img alt="Profile" src={firebase.auth().currentUser.photoURL} /> Sign Out!</button></div>            
             <h1>Welcome {firebase.auth().currentUser.displayName}</h1>
             
-            <h2>Display timeline or tweets</h2>
+            <h2>Display timeline or tweets {}</h2>
             <h2>Post tweet, Reply to a tweet, Retweet a tweet</h2>
             <div className="centerContent">
               <div className="selfCenter">              
-                <TwitterTimelineEmbed sourceType="profile" userId={firebase.auth().currentUser.providerData[0].uid} noFooter options={{height: 400}} />
-                <TwitterShareButton url={'https://twitter.com/' } options={{ text: '#reactjs is awesome', via: 'sathi' }}  />
+                <TwitterTimelineEmbed sourceType="profile" userId={Number(firebase.auth().currentUser.providerData[0].uid)} noFooter autoHeight noScrollbar />
+                <TwitterShareButton url={'https://twitter.com/'+firebase.auth().currentUser.uid} options={{ text: '#Your tweet here.', via: firebase.auth().currentUser.displayName }}  />
+              </div>
+            </div>
+            <div className="centerContent">
+              <div className="selfCenter">
+              <TwitterTweetEmbed tweetId={firebase.auth().currentUser.uid} />
               </div>
             </div>
           </span>
